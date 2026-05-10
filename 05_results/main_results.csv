@@ -1,0 +1,10 @@
+Task,System,Accuracy,F1,Notes
+Task 1 - Health,Baseline (Direct Hinglish),0.35,0.354,No translation; TF-IDF + BART-large-MNLI zero-shot; mean confidence 44.7%
+Task 1 - Health,RoBERTa (Translated),0.35,0.332,Llama-3.2 translation + RoBERTa cross-encoder (no fine-tune); mean confidence 36.9%
+Task 1 - Health,RoBERTa FT (Translated),0.50,0.353,Llama-3.2 translation + RoBERTa fine-tuned on SciFact; mean confidence 59.0%
+Task 1 - Health,PubMedBERT FT (Translated),0.45,0.207,Llama-3.2 translation + PubMedBERT fine-tuned on SciFact; mean confidence 69.4%
+Task 2 - News,MuRIL FT (5 epochs) - true,N/A,0.88,Precision 0.97 | Recall 0.81 | N=112
+Task 2 - News,MuRIL FT (5 epochs) - false,N/A,0.83,Precision 0.79 | Recall 0.87 | N=225
+Task 2 - News,MuRIL FT (5 epochs) - misleading,N/A,0.08,Precision 0.20 | Recall 0.05 | N=38
+Task 2 - News,MuRIL FT (5 epochs) - other,N/A,0.52,Precision 0.40 | Recall 0.72 | N=32
+Task 2 - News,MuRIL FT (5 epochs) - Overall,0.764,0.578 (macro),Eval loss 1.283 | Weighted F1 0.75 | N=407
